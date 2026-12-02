@@ -88,4 +88,4 @@ print(f"Standard Deviation = {sdtDeviation:.3f}")
 # Results :
 The mean and variance of arrivals of objects from feeder using probability distribution are calculated.
 
-# Github Source: https://github.com/Rifana11/Mean-and-Variance.git
+# Github Source: https://github.com/dhivyarajarm/Mean-and-Variance.git
